@@ -1,0 +1,24 @@
+/* Strategy B (shared chrome): hide page header + footer-nav + TOC on the homepage only,
+ * while keeping navbar + sidebar identical to the rest of the site.
+ * Per /create-landing-page Gotcha 2.
+ */
+html[data-current-path="/"] #content-side-layout,
+html[data-current-path="/"] #content-area > header#header,
+html[data-current-path="/"] #content-area > footer#footer,
+html[data-current-path="/"] #content-area > div.sticky.bottom-0 {
+  display: none !important;
+}
+
+html[data-current-path="/"] #content-area {
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: none !important;
+}
+
+html[data-current-path="/"] #content-area > #content {
+  margin-top: 0 !important;
+}
+
+html[data-current-path="/"] :where(div):has(> #content-area) {
+  padding-top: 0 !important;
+}
