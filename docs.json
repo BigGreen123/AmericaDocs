@@ -1,0 +1,101 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "luma",
+  "name": "The Amendments",
+  "colors": {
+    "primary": "#0B3D91",
+    "light": "#7FB3FF",
+    "dark": "#0B3D91"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "The Amendments",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "index",
+              "amendments/overview"
+            ]
+          },
+          {
+            "group": "Bill of Rights",
+            "pages": [
+              "amendments/amendment-i",
+              "amendments/amendment-ii",
+              "amendments/amendment-iii",
+              "amendments/amendment-iv",
+              "amendments/amendment-v",
+              "amendments/amendment-vi",
+              "amendments/amendment-vii",
+              "amendments/amendment-viii",
+              "amendments/amendment-ix",
+              "amendments/amendment-x"
+            ]
+          },
+          {
+            "group": "Pre-Civil War",
+            "pages": [
+              "amendments/amendment-xi",
+              "amendments/amendment-xii"
+            ]
+          },
+          {
+            "group": "Reconstruction Amendments",
+            "pages": [
+              "amendments/amendment-xiii",
+              "amendments/amendment-xiv",
+              "amendments/amendment-xv"
+            ]
+          },
+          {
+            "group": "Progressive Era",
+            "pages": [
+              "amendments/amendment-xvi",
+              "amendments/amendment-xvii",
+              "amendments/amendment-xviii",
+              "amendments/amendment-xix"
+            ]
+          },
+          {
+            "group": "Modern Era",
+            "pages": [
+              "amendments/amendment-xx",
+              "amendments/amendment-xxi",
+              "amendments/amendment-xxii",
+              "amendments/amendment-xxiii",
+              "amendments/amendment-xxiv",
+              "amendments/amendment-xxv",
+              "amendments/amendment-xxvi",
+              "amendments/amendment-xxvii"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "assistant",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "grok",
+      "aistudio",
+      "devin",
+      "windsurf",
+      "mcp",
+      "add-mcp",
+      "cursor",
+      "vscode",
+      "devin-mcp"
+    ]
+  },
+  "footer": {
+    "socials": {}
+  }
+}
