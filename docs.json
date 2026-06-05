@@ -2,6 +2,9 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "luma",
   "name": "The Amendments",
+  "appearance": {
+    "default": "light"
+  },
   "colors": {
     "primary": "#0B3D91",
     "light": "#7FB3FF",
@@ -16,7 +19,6 @@
           {
             "group": "Overview",
             "pages": [
-              "index",
               "amendments/overview"
             ]
           },
@@ -94,6 +96,11 @@
       "vscode",
       "devin-mcp"
     ]
+  },
+  "seo": {
+    "metatags": {
+      "description": "The 27 amendments to the U.S. Constitution, mirrored from the National Constitution Center."
+    }
   },
   "footer": {
     "socials": {}
