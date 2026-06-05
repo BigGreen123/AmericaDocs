@@ -3,12 +3,12 @@
   "theme": "luma",
   "name": "America's Docs",
   "appearance": {
-    "default": "light"
+    "default": "dark"
   },
   "colors": {
     "primary": "#0B3D91",
-    "light": "#7FB3FF",
-    "dark": "#3D6FCF"
+    "light": "#E5C46B",
+    "dark": "#0B3D91"
   },
   "favicon": "/favicon.svg",
   "logo": {
