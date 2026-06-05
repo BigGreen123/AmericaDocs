@@ -1,18 +1,125 @@
 ---
 title: "The Amendments"
-description: "A 1:1 Mintlify mirror of the 27 amendments to the U.S. Constitution, sourced from the National Constitution Center."
+description: "The 27 amendments to the U.S. Constitution, mirrored from the National Constitution Center."
 sidebarTitle: "Home"
+mode: "wide"
 ---
 
-There have been 27 amendments to the U.S. Constitution, beginning with the Bill of Rights — the first 10 amendments, ratified December 15, 1791.
+<section className="relative overflow-hidden rounded-2xl border border-[#0B3D91]/15 bg-gradient-to-br from-white via-[#eff5ff] to-[#dbe7ff] dark:from-[#04101f] dark:via-[#072142] dark:to-[#0a325e] dark:border-white/10 px-6 sm:px-10 py-12 sm:py-16 mt-2">
+  <div className="pointer-events-none absolute -top-24 -right-24 h-[420px] w-[420px] rounded-full bg-[#0B3D91] opacity-10 blur-3xl dark:opacity-25" />
+  <div className="pointer-events-none absolute -bottom-32 -left-32 h-[420px] w-[420px] rounded-full bg-[#B22234] opacity-10 blur-3xl dark:opacity-20" />
+  <div className="relative max-w-3xl">
+    <div className="inline-flex items-center gap-2 rounded-full border border-[#0B3D91]/30 bg-white/70 text-[#0B3D91] dark:border-white/20 dark:bg-white/5 dark:text-[#9fb9ff] px-3 py-1 text-xs font-semibold tracking-wide uppercase">
+      United States Constitution
+    </div>
+    <h1 className="mt-5 text-4xl sm:text-5xl font-bold text-[#0B1F44] dark:text-white">
+      The 27 Amendments
+    </h1>
+    <p className="mt-4 text-lg sm:text-xl text-slate-700 dark:text-slate-200/90">
+      The full text of every amendment to the U.S. Constitution, from the Bill of Rights (1791) to the Twenty-Seventh Amendment (1992). Adapted faithfully from the National Constitution Center.
+    </p>
+    <div className="mt-7 flex flex-wrap gap-3">
+      <a href="/amendments/amendment-i" className="inline-flex items-center justify-center rounded-lg bg-[#0B3D91] text-white px-5 py-2.5 text-sm font-semibold no-underline hover:bg-[#082c6b] transition-colors">
+        Start with the First Amendment
+      </a>
+      <a href="/amendments/overview" className="inline-flex items-center justify-center rounded-lg border border-[#0B3D91]/25 bg-white/80 text-[#0B3D91] px-5 py-2.5 text-sm font-semibold no-underline hover:bg-white hover:border-[#0B3D91]/40 dark:border-white/25 dark:bg-white/5 dark:text-white dark:hover:bg-white/10 transition-colors">
+        Browse all 27 amendments
+      </a>
+    </div>
+  </div>
+</section>
 
-This documentation set provides the canonical text of every amendment, organized into the eras when they were ratified.
+<div className="mx-auto max-w-7xl mt-16">
+  <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">Bill of Rights</h2>
+  <p className="mt-2 text-base text-slate-600 dark:text-slate-300/90">
+    The first ten amendments, ratified December 15, 1791. They safeguard individual liberties and place limits on federal power.
+  </p>
+</div>
 
 <CardGroup cols={2}>
-  <Card title="Browse all amendments" icon="list" href="/amendments/overview">
-    Jump to the full index, grouped by era from the Bill of Rights to the present day.
+  <Card title="First Amendment" icon="comments" href="/amendments/amendment-i">
+    Freedom of religion, speech, press, assembly, and petition.
   </Card>
-  <Card title="Start with the First Amendment" icon="comments" href="/amendments/amendment-i">
-    Begin with the foundation of American free speech, religion, press, assembly, and petition.
+  <Card title="Second Amendment" icon="shield" href="/amendments/amendment-ii">
+    Right to bear arms.
+  </Card>
+  <Card title="Third Amendment" icon="house" href="/amendments/amendment-iii">
+    Quartering of soldiers.
+  </Card>
+  <Card title="Fourth Amendment" icon="lock" href="/amendments/amendment-iv">
+    Protection against unreasonable search and seizure.
+  </Card>
+  <Card title="Fifth Amendment" icon="gavel" href="/amendments/amendment-v">
+    Grand jury, double jeopardy, self-incrimination, due process, takings.
+  </Card>
+  <Card title="Sixth Amendment" icon="scale-balanced" href="/amendments/amendment-vi">
+    Right to a speedy trial by jury, witnesses, and counsel.
+  </Card>
+  <Card title="Seventh Amendment" icon="users" href="/amendments/amendment-vii">
+    Jury trial in civil lawsuits.
+  </Card>
+  <Card title="Eighth Amendment" icon="ban" href="/amendments/amendment-viii">
+    No excessive fines or cruel and unusual punishment.
+  </Card>
+  <Card title="Ninth Amendment" icon="book" href="/amendments/amendment-ix">
+    Non-enumerated rights retained by the people.
+  </Card>
+  <Card title="Tenth Amendment" icon="landmark" href="/amendments/amendment-x">
+    Powers reserved to the states or the people.
   </Card>
 </CardGroup>
+
+<div className="mx-auto max-w-7xl mt-16">
+  <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">Reconstruction Amendments</h2>
+  <p className="mt-2 text-base text-slate-600 dark:text-slate-300/90">
+    Passed after the Civil War, these amendments abolished slavery, guaranteed equal protection, and protected voting rights.
+  </p>
+</div>
+
+<CardGroup cols={3}>
+  <Card title="Thirteenth Amendment" icon="unlock" href="/amendments/amendment-xiii">
+    Abolition of slavery. Ratified 1865.
+  </Card>
+  <Card title="Fourteenth Amendment" icon="users-line" href="/amendments/amendment-xiv">
+    Citizenship, equal protection, due process. Ratified 1868.
+  </Card>
+  <Card title="Fifteenth Amendment" icon="check-to-slot" href="/amendments/amendment-xv">
+    Right to vote not denied by race. Ratified 1870.
+  </Card>
+</CardGroup>
+
+<div className="mx-auto max-w-7xl mt-16">
+  <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">Pre-Civil War and Modern Era</h2>
+  <p className="mt-2 text-base text-slate-600 dark:text-slate-300/90">
+    From the Eleventh Amendment in 1795 through the Twenty-Seventh in 1992, every other amendment ratified by the United States.
+  </p>
+</div>
+
+<CardGroup cols={2}>
+  <Card title="Pre-Civil War" icon="feather" href="/amendments/amendment-xi">
+    Amendments XI–XII (1795–1804): Suits against states and the election of President and Vice President.
+  </Card>
+  <Card title="Progressive Era" icon="industry" href="/amendments/amendment-xvi">
+    Amendments XVI–XIX (1913–1920): Income tax, direct election of senators, Prohibition, women's suffrage.
+  </Card>
+  <Card title="Modern Era" icon="calendar-days" href="/amendments/amendment-xx">
+    Amendments XX–XXVII (1933–1992): Presidential succession, repeal of Prohibition, term limits, voting age, and more.
+  </Card>
+  <Card title="See all 27 amendments" icon="list" href="/amendments/overview">
+    The full index, organized by era, including ratification dates and short summaries.
+  </Card>
+</CardGroup>
+
+<div className="relative overflow-hidden rounded-2xl border border-[#0B3D91]/15 bg-gradient-to-br from-white via-[#f4f7ff] to-[#e0e9fb] dark:from-[#04101f] dark:via-[#072142] dark:to-[#0a325e] dark:border-transparent px-6 sm:px-10 py-10 mt-16">
+  <div className="relative max-w-3xl">
+    <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">About this documentation</h2>
+    <p className="mt-3 text-base text-slate-700 dark:text-slate-200/90">
+      Every page on this site mirrors the canonical amendment text and scholarly clauses published by the National Constitution Center. Use it as a quick offline reference, then jump back to the source for full interpretive essays.
+    </p>
+    <div className="mt-5 flex flex-wrap gap-3">
+      <a href="https://constitutioncenter.org/the-constitution/amendments" className="inline-flex items-center justify-center rounded-lg bg-[#0B3D91] text-white px-5 py-2.5 text-sm font-semibold no-underline hover:bg-[#082c6b] transition-colors">
+        Visit the National Constitution Center
+      </a>
+    </div>
+  </div>
+</div>
