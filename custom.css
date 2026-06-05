@@ -1,24 +1,54 @@
-/* Strategy B (shared chrome): hide page header + footer-nav + TOC on the homepage only,
- * while keeping navbar + sidebar identical to the rest of the site.
+/* ============================================================
+ * Homepage = fully chromeless, full-bleed custom landing page.
+ * Scoped to the homepage only via html[data-current-path="/"].
+ * Tested against the luma theme DOM (#navbar, #sidebar-content,
+ * #content-container, #content-area, #content).
  * Per /create-landing-page Gotcha 2.
- */
+ * ============================================================ */
+
+/* Hide all site chrome on the homepage: navbar + product tabs,
+ * sidebar, page header, footer-nav, TOC, and the sticky bottom bar. */
+html[data-current-path="/"] #navbar,
+html[data-current-path="/"] #sidebar-content,
 html[data-current-path="/"] #content-side-layout,
 html[data-current-path="/"] #content-area > header#header,
 html[data-current-path="/"] #content-area > footer#footer,
-html[data-current-path="/"] #content-area > div.sticky.bottom-0 {
+html[data-current-path="/"] #content-area > div.sticky.bottom-0,
+html[data-current-path="/"] #table-of-contents-layout {
   display: none !important;
 }
 
-html[data-current-path="/"] #content-area {
-  padding: 0 !important;
+/* Collapse the flex row so the content can go truly full-bleed. */
+html[data-current-path="/"] #content-container {
+  display: block !important;
   margin: 0 !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+}
+
+/* Full-bleed content area: kill the centering margin, max-width, padding. */
+html[data-current-path="/"] #content-area {
+  width: 100% !important;
   max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
-html[data-current-path="/"] #content-area > #content {
-  margin-top: 0 !important;
+html[data-current-path="/"] #content-area > #content,
+html[data-current-path="/"] #content {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
+/* Remove any top padding the layout wrapper reserves for the navbar. */
 html[data-current-path="/"] :where(div):has(> #content-area) {
   padding-top: 0 !important;
+}
+
+/* Belt-and-suspenders: zero the prose container offsets on the homepage. */
+html[data-current-path="/"] #page-context-menu {
+  display: none !important;
 }

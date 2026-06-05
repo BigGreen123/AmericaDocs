@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "luma",
-  "name": "The Amendments",
+  "name": "America's Docs",
   "appearance": {
     "default": "light"
   },
@@ -11,10 +11,49 @@
     "dark": "#3D6FCF"
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "The Amendments",
+        "tab": "Founding Documents",
+        "groups": [
+          {
+            "group": "Founding Documents",
+            "pages": [
+              "founding/overview",
+              "founding/declaration-of-independence",
+              "founding/articles-of-confederation"
+            ]
+          },
+          {
+            "group": "The Constitution",
+            "pages": [
+              "founding/constitution",
+              "founding/constitution-article-i",
+              "founding/constitution-article-ii",
+              "founding/constitution-article-iii",
+              "founding/constitution-article-iv",
+              "founding/constitution-article-v",
+              "founding/constitution-article-vi",
+              "founding/constitution-article-vii"
+            ]
+          },
+          {
+            "group": "The Federalist Papers",
+            "pages": [
+              "founding/federalist-papers",
+              "founding/federalist-10",
+              "founding/federalist-51",
+              "founding/federalist-78"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Amendments",
         "groups": [
           {
             "group": "Overview",
@@ -75,6 +114,74 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Speeches & Addresses",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "speeches/overview"
+            ]
+          },
+          {
+            "group": "Founding & Early Republic",
+            "pages": [
+              "speeches/washington-farewell-address",
+              "speeches/monroe-doctrine"
+            ]
+          },
+          {
+            "group": "Civil War Era",
+            "pages": [
+              "speeches/emancipation-proclamation",
+              "speeches/gettysburg-address",
+              "speeches/lincoln-second-inaugural"
+            ]
+          },
+          {
+            "group": "Twentieth Century",
+            "pages": [
+              "speeches/fdr-first-inaugural",
+              "speeches/fdr-four-freedoms",
+              "speeches/fdr-pearl-harbor",
+              "speeches/eisenhower-farewell",
+              "speeches/jfk-inaugural",
+              "speeches/i-have-a-dream"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Civil Rights",
+        "groups": [
+          {
+            "group": "Civil Rights & Reform",
+            "pages": [
+              "civil-rights/overview",
+              "civil-rights/northwest-ordinance",
+              "civil-rights/seneca-falls-declaration",
+              "civil-rights/civil-rights-act-1964",
+              "civil-rights/voting-rights-act-1965"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Supreme Court",
+        "groups": [
+          {
+            "group": "Landmark Cases",
+            "pages": [
+              "supreme-court/overview",
+              "supreme-court/marbury-v-madison",
+              "supreme-court/mcculloch-v-maryland",
+              "supreme-court/dred-scott-v-sandford",
+              "supreme-court/plessy-v-ferguson",
+              "supreme-court/brown-v-board"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -99,7 +206,7 @@
   },
   "seo": {
     "metatags": {
-      "description": "The 27 amendments to the U.S. Constitution, mirrored from the National Constitution Center."
+      "description": "America's Docs: the primary-source library of the United States — founding documents, the Constitution and its amendments, defining speeches, civil rights laws, and landmark Supreme Court cases."
     }
   },
   "footer": {

@@ -1,124 +1,350 @@
 ---
-title: "Home"
-description: "The 27 amendments to the U.S. Constitution, mirrored from the National Constitution Center."
-mode: "wide"
+title: "America's Docs"
+description: "The complete primary-source library of the United States — founding documents, the Constitution and its amendments, defining speeches, civil rights laws, and landmark Supreme Court cases."
+mode: "custom"
 ---
 
-<section className="relative overflow-hidden rounded-2xl border border-[#0B3D91]/15 bg-gradient-to-br from-white via-[#eff5ff] to-[#dbe7ff] dark:from-[#04101f] dark:via-[#072142] dark:to-[#0a325e] dark:border-white/10 px-6 sm:px-10 py-12 sm:py-16 mt-2">
-  <div className="pointer-events-none absolute -top-24 -right-24 h-[420px] w-[420px] rounded-full bg-[#0B3D91] opacity-10 blur-3xl dark:opacity-25" />
-  <div className="pointer-events-none absolute -bottom-32 -left-32 h-[420px] w-[420px] rounded-full bg-[#B22234] opacity-10 blur-3xl dark:opacity-20" />
-  <div className="relative max-w-3xl">
-    <div className="inline-flex items-center gap-2 rounded-full border border-[#0B3D91]/30 bg-white/70 text-[#0B3D91] dark:border-white/20 dark:bg-white/5 dark:text-[#9fb9ff] px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-      United States Constitution
+{/* ============================= SITE HEADER ============================= */}
+<div role="banner" className="sticky top-0 z-50 w-full border-b border-[#0B3D91]/15 bg-white/85 backdrop-blur-md dark:border-white/10 dark:bg-[#04101f]/85">
+  <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+    <a href="/" className="flex items-center gap-3 no-underline">
+      <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-[#0B3D91] to-[#B22234] shadow-sm">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff" style={{flexShrink: 0}}>
+          <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+        </svg>
+      </span>
+      <span className="flex flex-col leading-none">
+        <span className="text-base font-bold tracking-tight text-[#0B1F44] dark:text-white">America's Docs</span>
+        <span className="text-[11px] font-medium uppercase tracking-widest text-[#B22234] dark:text-[#ff8a93]">Primary Sources</span>
+      </span>
+    </a>
+    <div role="navigation" className="hidden items-center gap-7 lg:flex">
+      <a href="/founding/overview" className="text-sm font-semibold text-slate-600 no-underline transition-colors hover:text-[#0B3D91] dark:text-slate-300 dark:hover:text-white">Founding</a>
+      <a href="/amendments/overview" className="text-sm font-semibold text-slate-600 no-underline transition-colors hover:text-[#0B3D91] dark:text-slate-300 dark:hover:text-white">Amendments</a>
+      <a href="/speeches/overview" className="text-sm font-semibold text-slate-600 no-underline transition-colors hover:text-[#0B3D91] dark:text-slate-300 dark:hover:text-white">Speeches</a>
+      <a href="/civil-rights/overview" className="text-sm font-semibold text-slate-600 no-underline transition-colors hover:text-[#0B3D91] dark:text-slate-300 dark:hover:text-white">Civil Rights</a>
+      <a href="/supreme-court/overview" className="text-sm font-semibold text-slate-600 no-underline transition-colors hover:text-[#0B3D91] dark:text-slate-300 dark:hover:text-white">Supreme Court</a>
     </div>
-    <h1 className="mt-5 text-4xl sm:text-5xl font-bold text-[#0B1F44] dark:text-white">
-      The 27 Amendments
-    </h1>
-    <p className="mt-4 text-lg sm:text-xl text-slate-700 dark:text-slate-200/90">
-      The full text of every amendment to the U.S. Constitution, from the Bill of Rights (1791) to the Twenty-Seventh Amendment (1992). Adapted faithfully from the National Constitution Center.
-    </p>
-    <div className="mt-7 flex flex-wrap gap-3">
-      <a href="/amendments/amendment-i" className="inline-flex items-center justify-center rounded-lg bg-[#0B3D91] text-white px-5 py-2.5 text-sm font-semibold no-underline hover:bg-[#082c6b] transition-colors">
-        Start with the First Amendment
-      </a>
-      <a href="/amendments/overview" className="inline-flex items-center justify-center rounded-lg border border-[#0B3D91]/25 bg-white/80 text-[#0B3D91] px-5 py-2.5 text-sm font-semibold no-underline hover:bg-white hover:border-[#0B3D91]/40 dark:border-white/25 dark:bg-white/5 dark:text-white dark:hover:bg-white/10 transition-colors">
-        Browse all 27 amendments
-      </a>
+    <a href="/founding/declaration-of-independence" className="inline-flex items-center gap-2 rounded-lg bg-[#0B3D91] px-4 py-2 text-sm font-semibold text-white no-underline shadow-sm transition-colors hover:bg-[#082c6b]">
+      Read the Declaration
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{flexShrink: 0}}>
+        <path d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+      </svg>
+    </a>
+  </div>
+</div>
+
+{/* ============================= HERO ============================= */}
+<section className="relative isolate flex min-h-[88vh] items-center overflow-hidden">
+  <img
+    src="/images/hero-america.png"
+    alt="A bald eagle soaring in front of a waving American flag at sunrise, with B-2 stealth bombers flying overhead"
+    noZoom
+    className="absolute inset-0 -z-20 h-full w-full object-cover object-right"
+  />
+  <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#03070f]/90 via-[#03070f]/60 to-transparent" />
+  <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#03070f]/80 via-transparent to-[#03070f]/30" />
+
+  <div className="mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
+    <div className="max-w-2xl">
+      <div className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-widest text-white backdrop-blur-sm">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="#ff8a93" style={{flexShrink: 0}}>
+          <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+        </svg>
+        Of the People · By the People · For the People
+      </div>
+      <h1 className="mt-6 text-5xl font-extrabold leading-[1.05] tracking-tight text-white drop-shadow-lg sm:text-6xl lg:text-7xl">
+        The Documents That
+        <span className="bg-gradient-to-r from-[#7FB3FF] via-white to-[#ff9aa2] bg-clip-text text-transparent"> Built a Nation</span>
+      </h1>
+      <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-200 sm:text-xl">
+        From the Declaration of Independence to the Constitution and the speeches that defined American liberty — the complete primary-source library of the United States. Faithfully preserved, beautifully organized, and free for every citizen.
+      </p>
+      <div className="mt-9 flex flex-wrap gap-4">
+        <a href="/founding/declaration-of-independence" className="inline-flex items-center gap-2 rounded-xl bg-[#B22234] px-6 py-3.5 text-base font-bold text-white no-underline shadow-lg shadow-[#B22234]/30 transition-all hover:-translate-y-0.5 hover:bg-[#9a1d2d]">
+          Read the Declaration
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{flexShrink: 0}}>
+            <path d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+          </svg>
+        </a>
+        <a href="#collections" className="inline-flex items-center gap-2 rounded-xl border border-white/35 bg-white/10 px-6 py-3.5 text-base font-bold text-white no-underline backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:bg-white/20">
+          Explore the Library
+        </a>
+      </div>
     </div>
   </div>
 </section>
 
-<div className="mx-auto max-w-7xl mt-16">
-  <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">Bill of Rights</h2>
-  <p className="mt-2 text-base text-slate-600 dark:text-slate-300/90">
-    The first ten amendments, ratified December 15, 1791. They safeguard individual liberties and place limits on federal power.
-  </p>
+{/* ============================= STAT BAND ============================= */}
+<div className="relative overflow-hidden bg-[#0B1F44] dark:bg-[#020a16]">
+  <div className="h-1.5 w-full bg-gradient-to-r from-[#B22234] via-white to-[#0B3D91]" />
+  <div className="mx-auto grid max-w-7xl grid-cols-2 gap-y-8 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:px-8">
+    <div className="text-center">
+      <div className="text-4xl font-extrabold text-white sm:text-5xl">1776</div>
+      <div className="mt-1 text-sm font-medium uppercase tracking-wider text-[#7FB3FF]">Born in Revolution</div>
+    </div>
+    <div className="text-center">
+      <div className="text-4xl font-extrabold text-white sm:text-5xl">27</div>
+      <div className="mt-1 text-sm font-medium uppercase tracking-wider text-[#7FB3FF]">Amendments</div>
+    </div>
+    <div className="text-center">
+      <div className="text-4xl font-extrabold text-white sm:text-5xl">50+</div>
+      <div className="mt-1 text-sm font-medium uppercase tracking-wider text-[#7FB3FF]">Primary Sources</div>
+    </div>
+    <div className="text-center">
+      <div className="text-4xl font-extrabold text-white sm:text-5xl">250</div>
+      <div className="mt-1 text-sm font-medium uppercase tracking-wider text-[#7FB3FF]">Years of History</div>
+    </div>
+  </div>
 </div>
 
-<CardGroup cols={2}>
-  <Card title="First Amendment" icon="comments" href="/amendments/amendment-i">
-    Freedom of religion, speech, press, assembly, and petition.
-  </Card>
-  <Card title="Second Amendment" icon="shield" href="/amendments/amendment-ii">
-    Right to bear arms.
-  </Card>
-  <Card title="Third Amendment" icon="house" href="/amendments/amendment-iii">
-    Quartering of soldiers.
-  </Card>
-  <Card title="Fourth Amendment" icon="lock" href="/amendments/amendment-iv">
-    Protection against unreasonable search and seizure.
-  </Card>
-  <Card title="Fifth Amendment" icon="gavel" href="/amendments/amendment-v">
-    Grand jury, double jeopardy, self-incrimination, due process, takings.
-  </Card>
-  <Card title="Sixth Amendment" icon="scale-balanced" href="/amendments/amendment-vi">
-    Right to a speedy trial by jury, witnesses, and counsel.
-  </Card>
-  <Card title="Seventh Amendment" icon="users" href="/amendments/amendment-vii">
-    Jury trial in civil lawsuits.
-  </Card>
-  <Card title="Eighth Amendment" icon="ban" href="/amendments/amendment-viii">
-    No excessive fines or cruel and unusual punishment.
-  </Card>
-  <Card title="Ninth Amendment" icon="book" href="/amendments/amendment-ix">
-    Non-enumerated rights retained by the people.
-  </Card>
-  <Card title="Tenth Amendment" icon="landmark" href="/amendments/amendment-x">
-    Powers reserved to the states or the people.
-  </Card>
-</CardGroup>
+{/* ============================= COLLECTIONS ============================= */}
+<div id="collections" className="bg-white dark:bg-[#04101f]">
+  <div className="mx-auto max-w-7xl px-4 pb-4 pt-20 sm:px-6 lg:px-8">
+    <div className="max-w-2xl">
+      <div className="text-sm font-bold uppercase tracking-widest text-[#B22234] dark:text-[#ff8a93]">The Library</div>
+      <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0B1F44] dark:text-white sm:text-4xl">Explore the Collections</h2>
+      <p className="mt-3 text-lg text-slate-600 dark:text-slate-300/90">
+        Five collections spanning nearly 250 years — every charter, amendment, address, and decision that shaped the United States.
+      </p>
+    </div>
+  </div>
 
-<div className="mx-auto max-w-7xl mt-16">
-  <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">Reconstruction Amendments</h2>
-  <p className="mt-2 text-base text-slate-600 dark:text-slate-300/90">
-    Passed after the Civil War, these amendments abolished slavery, guaranteed equal protection, and protected voting rights.
-  </p>
+  <div className="mx-auto max-w-7xl px-4 pb-16 pt-8 sm:px-6 lg:px-8">
+    <CardGroup cols={3}>
+      <Card title="Founding Documents" icon="feather-pointed" href="/founding/overview">
+        The Declaration, the Articles of Confederation, the Constitution, and the Federalist Papers.
+      </Card>
+      <Card title="The Bill of Rights & Amendments" icon="scroll" href="/amendments/overview">
+        All 27 amendments to the Constitution, organized by era.
+      </Card>
+      <Card title="Speeches & Addresses" icon="microphone-lines" href="/speeches/overview">
+        From Washington's Farewell to "I Have a Dream."
+      </Card>
+      <Card title="Civil Rights & Reform" icon="scale-balanced" href="/civil-rights/overview">
+        The documents and laws that expanded equality and the vote.
+      </Card>
+      <Card title="Landmark Supreme Court Cases" icon="gavel" href="/supreme-court/overview">
+        The decisions that gave the Constitution its meaning.
+      </Card>
+      <Card title="The Constitution, Article by Article" icon="building-columns" href="/founding/constitution">
+        The Preamble and all seven articles of the supreme law.
+      </Card>
+    </CardGroup>
+  </div>
 </div>
 
-<CardGroup cols={3}>
-  <Card title="Thirteenth Amendment" icon="unlock" href="/amendments/amendment-xiii">
-    Abolition of slavery. Ratified 1865.
-  </Card>
-  <Card title="Fourteenth Amendment" icon="users-line" href="/amendments/amendment-xiv">
-    Citizenship, equal protection, due process. Ratified 1868.
-  </Card>
-  <Card title="Fifteenth Amendment" icon="check-to-slot" href="/amendments/amendment-xv">
-    Right to vote not denied by race. Ratified 1870.
-  </Card>
-</CardGroup>
+{/* ============================= SPIRIT OF AMERICA (photo cards) ============================= */}
+<div className="bg-gradient-to-b from-[#f4f7ff] to-white dark:from-[#061831] dark:to-[#04101f]">
+  <div className="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div className="mx-auto max-w-2xl text-center">
+      <div className="text-sm font-bold uppercase tracking-widest text-[#B22234] dark:text-[#ff8a93]">Life · Liberty · The Pursuit of Happiness</div>
+      <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0B1F44] dark:text-white sm:text-4xl">The Spirit of America</h2>
+      <p className="mt-3 text-lg text-slate-600 dark:text-slate-300/90">
+        Three enduring ideals — and the founding texts that secured them for every generation.
+      </p>
+    </div>
+  </div>
 
-<div className="mx-auto max-w-7xl mt-16">
-  <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">Pre-Civil War and Modern Era</h2>
-  <p className="mt-2 text-base text-slate-600 dark:text-slate-300/90">
-    From the Eleventh Amendment in 1795 through the Twenty-Seventh in 1992, every other amendment ratified by the United States.
-  </p>
+  <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 py-12 sm:px-6 md:grid-cols-3 lg:px-8">
+    <a href="/amendments/amendment-i" className="group block overflow-hidden rounded-2xl border border-[#0B3D91]/15 bg-white no-underline shadow-sm transition-all hover:-translate-y-1 hover:border-[#0B3D91]/40 hover:shadow-xl dark:border-white/10 dark:bg-white/5">
+      <div className="relative h-52 overflow-hidden">
+        <img src="/images/eagle.png" alt="A bald eagle in front of the American flag" noZoom className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+        <div className="absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-[#B22234] via-white to-[#0B3D91]" />
+      </div>
+      <div className="p-6">
+        <h3 className="text-xl font-bold text-[#0B1F44] dark:text-white">Liberty</h3>
+        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300/90">
+          The freedoms of speech, faith, and assembly — guaranteed by the First Amendment and the Bill of Rights.
+        </p>
+        <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#0B3D91] dark:text-[#7FB3FF]">
+          Read the Bill of Rights
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-1" style={{flexShrink: 0}}>
+            <path d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+          </svg>
+        </span>
+      </div>
+    </a>
+
+    <a href="/speeches/eisenhower-farewell" className="group block overflow-hidden rounded-2xl border border-[#0B3D91]/15 bg-white no-underline shadow-sm transition-all hover:-translate-y-1 hover:border-[#0B3D91]/40 hover:shadow-xl dark:border-white/10 dark:bg-white/5">
+      <div className="relative h-52 overflow-hidden">
+        <img src="/images/bomber.png" alt="A B-2 stealth bomber flying over the American flag" noZoom className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+        <div className="absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-[#B22234] via-white to-[#0B3D91]" />
+      </div>
+      <div className="p-6">
+        <h3 className="text-xl font-bold text-[#0B1F44] dark:text-white">Defense of Freedom</h3>
+        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300/90">
+          The power to provide for the common defense — and Eisenhower's timeless warning to a free republic.
+        </p>
+        <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#0B3D91] dark:text-[#7FB3FF]">
+          Read Eisenhower's Farewell
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-1" style={{flexShrink: 0}}>
+            <path d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+          </svg>
+        </span>
+      </div>
+    </a>
+
+    <a href="/founding/declaration-of-independence" className="group block overflow-hidden rounded-2xl border border-[#0B3D91]/15 bg-white no-underline shadow-sm transition-all hover:-translate-y-1 hover:border-[#0B3D91]/40 hover:shadow-xl dark:border-white/10 dark:bg-white/5">
+      <div className="relative h-52 overflow-hidden">
+        <img src="/images/baseball.png" alt="A baseball and bat on a sunlit field with the American flag" noZoom className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+        <div className="absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-[#B22234] via-white to-[#0B3D91]" />
+      </div>
+      <div className="p-6">
+        <h3 className="text-xl font-bold text-[#0B1F44] dark:text-white">The Pursuit of Happiness</h3>
+        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300/90">
+          The self-evident truth at the heart of the American promise — life, liberty, and the pursuit of happiness.
+        </p>
+        <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-[#0B3D91] dark:text-[#7FB3FF]">
+          Read the Declaration
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="transition-transform group-hover:translate-x-1" style={{flexShrink: 0}}>
+            <path d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+          </svg>
+        </span>
+      </div>
+    </a>
+  </div>
 </div>
 
-<CardGroup cols={2}>
-  <Card title="Pre-Civil War" icon="feather" href="/amendments/amendment-xi">
-    Amendments XI–XII (1795–1804): Suits against states and the election of President and Vice President.
-  </Card>
-  <Card title="Progressive Era" icon="industry" href="/amendments/amendment-xvi">
-    Amendments XVI–XIX (1913–1920): Income tax, direct election of senators, Prohibition, women's suffrage.
-  </Card>
-  <Card title="Modern Era" icon="calendar-days" href="/amendments/amendment-xx">
-    Amendments XX–XXVII (1933–1992): Presidential succession, repeal of Prohibition, term limits, voting age, and more.
-  </Card>
-  <Card title="See all 27 amendments" icon="list" href="/amendments/overview">
-    The full index, organized by era, including ratification dates and short summaries.
-  </Card>
-</CardGroup>
+{/* ============================= CORNERSTONES ============================= */}
+<div className="bg-white dark:bg-[#04101f]">
+  <div className="mx-auto max-w-7xl px-4 pb-4 pt-20 sm:px-6 lg:px-8">
+    <div className="max-w-2xl">
+      <div className="text-sm font-bold uppercase tracking-widest text-[#B22234] dark:text-[#ff8a93]">Start Here</div>
+      <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0B1F44] dark:text-white sm:text-4xl">Cornerstones of the Republic</h2>
+      <p className="mt-3 text-lg text-slate-600 dark:text-slate-300/90">
+        The documents most often read, cited, and remembered — the perfect place to begin.
+      </p>
+    </div>
+  </div>
 
-<div className="relative overflow-hidden rounded-2xl border border-[#0B3D91]/15 bg-gradient-to-br from-white via-[#f4f7ff] to-[#e0e9fb] dark:from-[#04101f] dark:via-[#072142] dark:to-[#0a325e] dark:border-transparent px-6 sm:px-10 py-10 mt-16">
-  <div className="relative max-w-3xl">
-    <h2 className="text-2xl sm:text-3xl font-bold text-[#0B1F44] dark:text-white">About this documentation</h2>
-    <p className="mt-3 text-base text-slate-700 dark:text-slate-200/90">
-      Every page on this site mirrors the canonical amendment text and scholarly clauses published by the National Constitution Center. Use it as a quick offline reference, then jump back to the source for full interpretive essays.
+  <div className="mx-auto max-w-7xl px-4 pb-20 pt-8 sm:px-6 lg:px-8">
+    <CardGroup cols={3}>
+      <Card title="Declaration of Independence" icon="flag-usa" href="/founding/declaration-of-independence">
+        1776 · "We hold these truths to be self-evident..."
+      </Card>
+      <Card title="The Constitution" icon="landmark" href="/founding/constitution">
+        1787 · "We the People of the United States..."
+      </Card>
+      <Card title="Bill of Rights" icon="shield-halved" href="/amendments/amendment-i">
+        1791 · The first ten amendments.
+      </Card>
+      <Card title="The Gettysburg Address" icon="dove" href="/speeches/gettysburg-address">
+        1863 · "...a new birth of freedom."
+      </Card>
+      <Card title="Marbury v. Madison" icon="gavel" href="/supreme-court/marbury-v-madison">
+        1803 · The origin of judicial review.
+      </Card>
+      <Card title="Brown v. Board of Education" icon="school" href="/supreme-court/brown-v-board">
+        1954 · The end of "separate but equal."
+      </Card>
+    </CardGroup>
+  </div>
+</div>
+
+{/* ============================= HOW TO BEGIN ============================= */}
+<div className="bg-gradient-to-b from-[#f4f7ff] to-white dark:from-[#061831] dark:to-[#04101f]">
+  <div className="mx-auto max-w-3xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div className="text-sm font-bold uppercase tracking-widest text-[#B22234] dark:text-[#ff8a93]">A Citizen's Path</div>
+    <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0B1F44] dark:text-white sm:text-4xl">Where to Begin</h2>
+    <p className="mt-3 text-lg text-slate-600 dark:text-slate-300/90">
+      Three documents, read in order, tell the story of how a people declared their freedom and then built a government to protect it.
     </p>
-    <div className="mt-5 flex flex-wrap gap-3">
-      <a href="https://constitutioncenter.org/the-constitution/amendments" className="inline-flex items-center justify-center rounded-lg bg-[#0B3D91] text-white px-5 py-2.5 text-sm font-semibold no-underline hover:bg-[#082c6b] transition-colors">
-        Visit the National Constitution Center
-      </a>
+  </div>
+
+  <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:px-8">
+    <Steps>
+      <Step title="Declare independence (1776)">
+        Begin with the [Declaration of Independence](/founding/declaration-of-independence) — the bold announcement that the thirteen colonies were, and of right ought to be, free and independent states.
+      </Step>
+      <Step title="Establish a government (1787)">
+        Read [the Constitution](/founding/constitution) — the supreme law of the land — then follow it [article by article](/founding/constitution-article-i) to see how power is divided and balanced.
+      </Step>
+      <Step title="Secure the people's rights (1791)">
+        Finish with the [Bill of Rights](/amendments/amendment-i) and the amendments that followed, expanding liberty and the vote across the centuries.
+      </Step>
+    </Steps>
+  </div>
+</div>
+
+{/* ============================= CLOSING CTA ============================= */}
+<div className="bg-white px-4 py-20 dark:bg-[#04101f] sm:px-6 lg:px-8">
+  <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl border border-[#0B3D91]/20 dark:border-transparent">
+    <img src="/images/hero-america.png" alt="" noZoom className="absolute inset-0 h-full w-full object-cover object-center" />
+    <div className="absolute inset-0 bg-gradient-to-r from-[#03070f]/90 via-[#03070f]/70 to-[#03070f]/40" />
+    <div className="relative px-8 py-16 sm:px-14 sm:py-20">
+      <div className="max-w-2xl">
+        <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
+          Read the words that made history.
+        </h2>
+        <p className="mt-4 max-w-xl text-lg text-slate-200">
+          The founding texts of the United States — faithful, complete, and free for all. Liberty begins with knowing what you stand for.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-4">
+          <a href="/founding/declaration-of-independence" className="inline-flex items-center gap-2 rounded-xl bg-[#B22234] px-6 py-3.5 text-base font-bold text-white no-underline shadow-lg shadow-[#B22234]/30 transition-all hover:-translate-y-0.5 hover:bg-[#9a1d2d]">
+            Start with the Declaration
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{flexShrink: 0}}>
+              <path d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+            </svg>
+          </a>
+          <a href="/founding/constitution" className="inline-flex items-center gap-2 rounded-xl border border-white/35 bg-white/10 px-6 py-3.5 text-base font-bold text-white no-underline backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:bg-white/20">
+            Read the Constitution
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{/* ============================= FOOTER ============================= */}
+<div role="contentinfo" className="border-t border-[#0B3D91]/15 bg-[#0B1F44] dark:border-white/10 dark:bg-[#020a16]">
+  <div className="h-1.5 w-full bg-gradient-to-r from-[#B22234] via-white to-[#0B3D91]" />
+  <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-14 sm:px-6 md:grid-cols-4 lg:px-8">
+    <div className="col-span-2 md:col-span-1">
+      <div className="flex items-center gap-3">
+        <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-[#0B3D91] to-[#B22234]">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffffff" style={{flexShrink: 0}}>
+            <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+          </svg>
+        </span>
+        <span className="text-base font-bold text-white">America's Docs</span>
+      </div>
+      <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-300/80">
+        The primary-source library of the United States. Faithful transcriptions of the documents that built a nation.
+      </p>
+    </div>
+    <div>
+      <div className="text-xs font-bold uppercase tracking-widest text-[#7FB3FF]">Founding</div>
+      <ul className="mt-4 space-y-2.5">
+        <li><a href="/founding/declaration-of-independence" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Declaration</a></li>
+        <li><a href="/founding/constitution" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Constitution</a></li>
+        <li><a href="/founding/federalist-papers" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Federalist Papers</a></li>
+        <li><a href="/founding/articles-of-confederation" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Articles of Confederation</a></li>
+      </ul>
+    </div>
+    <div>
+      <div className="text-xs font-bold uppercase tracking-widest text-[#7FB3FF]">Liberty</div>
+      <ul className="mt-4 space-y-2.5">
+        <li><a href="/amendments/overview" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Amendments</a></li>
+        <li><a href="/amendments/amendment-i" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Bill of Rights</a></li>
+        <li><a href="/civil-rights/overview" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Civil Rights</a></li>
+        <li><a href="/civil-rights/voting-rights-act-1965" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Voting Rights Act</a></li>
+      </ul>
+    </div>
+    <div>
+      <div className="text-xs font-bold uppercase tracking-widest text-[#7FB3FF]">Voices</div>
+      <ul className="mt-4 space-y-2.5">
+        <li><a href="/speeches/overview" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Speeches</a></li>
+        <li><a href="/speeches/gettysburg-address" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Gettysburg Address</a></li>
+        <li><a href="/speeches/i-have-a-dream" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">I Have a Dream</a></li>
+        <li><a href="/supreme-court/overview" className="text-sm text-slate-300/90 no-underline transition-colors hover:text-white">Supreme Court</a></li>
+      </ul>
+    </div>
+  </div>
+  <div className="border-t border-white/10">
+    <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-6 sm:flex-row sm:px-6 lg:px-8">
+      <p className="text-xs text-slate-400">Texts adapted from the U.S. National Archives, the Avalon Project, and the National Constitution Center.</p>
+      <p className="text-xs font-medium text-slate-300">E Pluribus Unum · Out of Many, One</p>
     </div>
   </div>
 </div>
