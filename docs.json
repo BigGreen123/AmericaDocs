@@ -15,13 +15,8 @@
     "tabs": [
       {
         "tab": "The Amendments",
-        "groups": [
-          {
-            "group": "Overview",
-            "pages": [
-              "amendments/overview"
-            ]
-          },
+        "pages": [
+          "amendments/overview",
           {
             "group": "Bill of Rights",
             "pages": [
