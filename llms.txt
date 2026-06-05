@@ -1,0 +1,50 @@
+# The Amendments
+
+> The 27 amendments to the U.S. Constitution, mirrored faithfully from the National Constitution Center. Each page contains the canonical amendment text, signing details, and links to scholarly clauses and interpretive essays. Use this index to navigate every amendment by era.
+
+## Overview
+
+- [Home](/index.md): Landing page with hero, era summary, and curated amendment cards.
+- [All Amendments](/amendments/overview.md): Index of all 27 amendments grouped by era (Bill of Rights, Pre-Civil War, Reconstruction, Progressive Era, Modern Era).
+
+## Bill of Rights (1791)
+
+- [First Amendment](/amendments/amendment-i.md): Freedom of Religion, Speech, Press, Assembly, and Petition.
+- [Second Amendment](/amendments/amendment-ii.md): Right to Bear Arms.
+- [Third Amendment](/amendments/amendment-iii.md): Quartering of Soldiers.
+- [Fourth Amendment](/amendments/amendment-iv.md): Search and Seizure.
+- [Fifth Amendment](/amendments/amendment-v.md): Grand Jury, Double Jeopardy, Self Incrimination, Due Process, Takings.
+- [Sixth Amendment](/amendments/amendment-vi.md): Right to a Speedy Trial by Jury, Witnesses, and Counsel.
+- [Seventh Amendment](/amendments/amendment-vii.md): Jury Trial in Civil Lawsuits.
+- [Eighth Amendment](/amendments/amendment-viii.md): Excessive Fines, Cruel and Unusual Punishment.
+- [Ninth Amendment](/amendments/amendment-ix.md): Non-Enumerated Rights Retained by the People.
+- [Tenth Amendment](/amendments/amendment-x.md): Powers Reserved to the States or the People.
+
+## Pre-Civil War
+
+- [Eleventh Amendment](/amendments/amendment-xi.md): Suits Against States. Ratified 1795.
+- [Twelfth Amendment](/amendments/amendment-xii.md): Election of President and Vice President. Ratified 1804.
+
+## Reconstruction Amendments
+
+- [Thirteenth Amendment](/amendments/amendment-xiii.md): Abolition of Slavery. Ratified 1865.
+- [Fourteenth Amendment](/amendments/amendment-xiv.md): Citizenship Rights, Equal Protection, Apportionment, Civil War Debt. Ratified 1868.
+- [Fifteenth Amendment](/amendments/amendment-xv.md): Right to Vote Not Denied by Race. Ratified 1870.
+
+## Progressive Era
+
+- [Sixteenth Amendment](/amendments/amendment-xvi.md): Income Tax. Ratified 1913.
+- [Seventeenth Amendment](/amendments/amendment-xvii.md): Popular Election of Senators. Ratified 1913.
+- [Eighteenth Amendment](/amendments/amendment-xviii.md): Prohibition of Liquor. Ratified 1919.
+- [Nineteenth Amendment](/amendments/amendment-xix.md): Women's Right to Vote. Ratified 1920.
+
+## Modern Era
+
+- [Twentieth Amendment](/amendments/amendment-xx.md): Presidential Term and Succession, Assembly of Congress. Ratified 1933.
+- [Twenty-First Amendment](/amendments/amendment-xxi.md): Repeal of Prohibition. Ratified 1933.
+- [Twenty-Second Amendment](/amendments/amendment-xxii.md): Two-Term Limit on the Presidency. Ratified 1951.
+- [Twenty-Third Amendment](/amendments/amendment-xxiii.md): Presidential Vote for D.C. Ratified 1961.
+- [Twenty-Fourth Amendment](/amendments/amendment-xxiv.md): Abolition of Poll Taxes. Ratified 1964.
+- [Twenty-Fifth Amendment](/amendments/amendment-xxv.md): Presidential Disability and Succession. Ratified 1967.
+- [Twenty-Sixth Amendment](/amendments/amendment-xxvi.md): Right to Vote at Age 18. Ratified 1971.
+- [Twenty-Seventh Amendment](/amendments/amendment-xxvii.md): Congressional Compensation. Ratified 1992.
